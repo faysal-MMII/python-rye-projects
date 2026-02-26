@@ -1,0 +1,28 @@
+[project]
+name = "api-client-builder"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "faysal-MMII", email = "eccodg02@proton.me" }
+]
+dependencies = [
+    "click>=8.3.1",
+    "requests>=2.32.5",
+    "jinja2>=3.1.6",
+]
+readme = "README.md"
+requires-python = ">= 3.8"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.rye]
+managed = true
+dev-dependencies = []
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/api_client_builder"]
